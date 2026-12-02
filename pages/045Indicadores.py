@@ -13,7 +13,9 @@ if 'usuario' in st.session_state:
     
     presentar_encabezado()
     st.title(APP + " - Indicadores")
-    innovación, publicoverde, proyeccioninfacion, tasadesempleo, pronosticotipocambio = st.tabs(["Innovación", "Espacio Público Verde","Proyección Inflación","Tasa de desempleo urbano", "Pronóstico Tipo de Cambio"])
+    #innovación, publicoverde, proyeccioninfacion, tasadesempleo, pronosticotipocambio = st.tabs(["Innovación", "Espacio Público Verde","Proyección Inflación","Tasa de desempleo urbano", "Pronóstico Tipo de Cambio"])
+    innovación, publicoverde, proyeccioninflacion = st.columns(3)
+    tasadesempleo, pronosticotipocambio = st.columns(2)
 
     with innovación:
 
@@ -71,7 +73,7 @@ if 'usuario' in st.session_state:
         )
         st.plotly_chart(fig2, width='stretch', theme="streamlit", config={"displayModeBar": False})
 
-    with proyeccioninfacion:
+    with proyeccioninflacion:
 
         # Proyeción de la inflación en Colombia
         st.subheader('Proyección de la inflación en Colombia')
