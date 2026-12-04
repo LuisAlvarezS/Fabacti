@@ -4,6 +4,8 @@ Consultoria en tecnologías de la información ©️ 2026
 
 Todos los derechos reservados de autor
 
+---
+
 ## Historia
 
 Es una historia producto de la imaginacion y pretende mostrar un ideal de lo que podrian o no ser.
@@ -12,7 +14,7 @@ Por tanto el espacio, el tiempo y las circuntancias de las ocurrencias no tienen
 
 LLegan el tiempo de terminar el tiempo escolar, las vacaciones, y todo se repetia cada año. Al terminar el año escolar, normalmente vienres por la tarde, se madrugaba el sabado a buscar el bus escaleras, unico de ese dia, que salia a las 6 de la mañana. El conductor no preguntaba por el tiquete ni por la plata, es ya sabia que el abuelo pagaba al llegar al pueblo. Entonces se emprendia el viaje. Solo se viajaba con lo que de tenia puesto, esa misma muda de ropa y zapatos servirian para el regreso. Se iniciaba la travesia del transporte que hasta cierta parte muy corta esra pavimentada la mayoria era carretera destapada.
 
-## LA VIDA ES UN CUENTO REPLETO DE VIVENCIAS
+## La vida es un cuento repleto de voivencias
 
 En una mañana de invierno se levanta y se dirige a la esquina del corredor de la casa, pone la
 mirada hacia la montaña cubierta de neblina a la espera del café que elabora la abuela, antes
@@ -229,4 +231,30 @@ La señora de la casa dirariamente despertaba muy temprano, por eso de las 4 de 
 El señor de la casa compartia en semana las labores de la finca y los fines de semana atendia su negocio en el pueblo. Su casa en el pueblo la habitabana suus hermanas las cuales dependian su sustento del señor y era ellas los que cuidaba los fines de semana de el, tanto en sus oficios .....
 
 
-continua ....
+| Capitulo | Contenido | Notas |
+|-----|--------------------------|----------------------------------|
+| Capitulo 1 |  Universidad | Estudios de Ingenieria de Sistemas y la especializacion en Gerencia de Informacion |
+| Capitulo 2 | Trabajos | Vendedor de libros, almacenista, profesor, estudiante y profesional |
+| Capitulo 3 | Escuela | Primaria Escuela Jose de San Martin, Escuela Guatemala y Escuela Jhon Uribe Escobar |
+| Capitulo 4 | Nietos | Samuel y Matias |
+| Capitulo 5 | Matrimonio | Luz Miriam Builes Zapata |
+| Capitulo 6 | Anza | Nacimiento, abuelos, divisadero, la puria, Anza, Medellin |
+| Capitulo 7 | Colegios | Liceo Antioqueño, Colegio Belen, Colegio Concejo de Medellin |
+| Capitulo 8 | Hijos | Juan David y Ana Carolina |
+
+## Buscando como organizar la historia
+
+El personaje principal es una persona sensata, honesta, inteligente, de caracter malhumerado, de piel morena. Hijo de padres paisas de pueblo y migrados a la gran ciudad. 
+
+Tiene la caracterisitica de haber vivido en tiempos de grandes cambios sociales, desde montar en mula en caminos de herradura, conocer arrieros de sepa, hacer panela en trapiches con caballos, ordeñar manualmente a ser Ingenerio de sistemas con especializacion en Gerencia de Informacion. De ser vendedor de empanadas, calzones, libros a ser voceador, a almacenista de productos agricolas, mensajero de transporte de almacen de electrodomesticos, mensajero de eventos ganaderos, vendedor de aguacates. Todo un contraste y una gran aventura de pasar de la triqueza a la pobresa y luego a ser un asalariado de clase media. De vivir en el campo a pasar a la gran ciudad y recorrerla por varios estratos sociales desde 1 al 6.
+
+La historia no debe ser cronologica, para no aburrir a los lectores, sera de contraste, asi comno la vida real, solo que el orden sera aleatprio.
+
+Me imagino los capitulos asi: Universidad, trabajos, escuela, nietos, matrimonio, Anza, colegios, hijos.
+
+Ahora falta ponerle nombre al contador de la histoia. Se me ocurren muchos, muy comunes por cierto, pero quiero alguno que represente a todos, como un consolidador de varios y represente a ese dueño de la historia.
+
+## Un intento ...
+
+Era las 5 de la mañana y Jose Luis se depesperto muy tranquilo, se levanto de la cama y se dirigio al baño para asearse. Una ñana tranquila de verano, el sol ya casi salia por el oriente, se alcanzaba a divisar desde la pieza de atras de la casa, donde dormia Jose Luis al lado de su hermano Leo. Leo era unos de los hermanos conque Jose Luis conmpartia habitacion y optros menesteres de adoslescentes, convivian de forma amigable aunque a veces el caracter de los dos era contradictorio, Jose Luis ordenado y cuidados de cada detalle y ademas de que planeaba todas las actividades y las hacia cumplir tal cual programadas en cambio su hermano Leo desordenado y sin planes especifico, pero de una gran inteligencia, pero su orgullo de querer hacer las cosas con el las queria no lo dejo llegar muy lejos. Fue un tiempo de armonia, de compartir, de respeto sobre todo y de gran alegria. En la musica coincidian aunque con diferentes interpretes pero igual se toleraban en ese sentido, cada cual escuchaba lo suyo y el otro lo soportaba, y sobre todo en la diferencia del volumnen de poner la musica. Y asi pasabamos los tiempos cada uno en su disciplina Jose Luis Ingeniero y Leo en medicina.
+

@@ -13,9 +13,9 @@ if 'usuario' in st.session_state:
     
     presentar_encabezado()
     st.title(APP + " - Indicadores")
-    #innovación, publicoverde, proyeccioninfacion, tasadesempleo, pronosticotipocambio = st.tabs(["Innovación", "Espacio Público Verde","Proyección Inflación","Tasa de desempleo urbano", "Pronóstico Tipo de Cambio"])
-    innovación, publicoverde, proyeccioninflacion = st.columns(3)
-    tasadesempleo, pronosticotipocambio = st.columns(2)
+
+    proyeccioninflacion, pronosticotipocambio = st.columns(2)
+    tasadesempleo, innovación, publicoverde  = st.columns(3)
 
     with innovación:
 
@@ -24,8 +24,8 @@ if 'usuario' in st.session_state:
         st.divider()
 
         datos_pcii = pd.DataFrame({
-            "Fecha": ["2019", "2020", "2021", "2022", "2023", "2024", "2025"],
-            "Colombia": [67, 68, 67, 63, 66, 61, 71]
+            "Fecha": ["2019", "2020", "2021", "2022", "2023", "2024", "2025","2026"],
+            "Colombia": [67, 68, 67, 63, 66, 61, 71, 78]
             })
         rango_min = datos_pcii['Colombia'].min() - 5
         rango_max = datos_pcii['Colombia'].max() + 5
@@ -42,7 +42,7 @@ if 'usuario' in st.session_state:
                 yaxis=dict(autorange='reversed',
                     range=[rango_min, rango_max],
                     ),
-                    showlegend=False,
+                    showlegend=False,          
         )
         st.plotly_chart(fig1, width='stretch', theme="streamlit", config={"displayModeBar": False})
 
