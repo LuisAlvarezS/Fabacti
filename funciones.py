@@ -57,7 +57,15 @@ def frase_aleatoria():
             "El éxito es la suma de pequeños esfuerzos repetidos día tras día. - Robert Collier",
             "No cuentes los días, haz que los días cuenten. - Muhammad Ali",
             "El único lugar donde el éxito viene antes que el trabajo es en el diccionario. - Vidal Sassoon",
-            "La vida es 10% lo que me ocurre y 90% cómo reacciono a ello. - Charles R. Swindoll"
+            "La vida es 10% lo que me ocurre y 90% cómo reacciono a ello. - Charles R. Swindoll",
+            "El fracaso es simplemente la oportunidad de comenzar de nuevo, esta vez de manera más inteligente. - Henry Ford",
+            "No importa cuántas veces fracases, solo necesitas acertar una vez. - Mark Cuban",
+            "El éxito no es la clave de la felicidad. La felicidad es la clave del éxito. - Albert Schweitzer",
+            "La disciplina es el puente entre metas y logros. - Jim Rohn",
+            "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo. - Winston Churchill",
+            "La mejor manera de predecir el futuro es crearlo. - Peter Drucker",
+            "El éxito no es definitivo, el fracaso no es fatal: lo que cuenta es el coraje para continuar. - Winston Churchill",
+
         ]
         wfrase = random.choice(frases)
         partes = re.split(r'(?<=\.)\s*-\s*', wfrase)
