@@ -37,7 +37,7 @@ if 'usuario' in st.session_state and st.session_state['usuario'] == 'albeiro.alv
         
     with pinares:
         apto = 'Pinares701'
-
+        
         st.subheader('Ultima Facturacion: ' + fsp.ultimafactura(apto) ) 
 
         datospinaresconsumo = datosconsumo[ datosconsumo['Unidad'] == apto] 

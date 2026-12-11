@@ -167,9 +167,10 @@ def existeevento(fecha,  evento):
         return(True)
 
 # Lista de libros
-def listalibros():
+def lista_libros():
     conn = sqlite3.connect(co.BD)
-    df = pd.read_sql_query("select id_libros, isbn, titulo, autor, leidom, leidoa, portada, resumen, categoria, fechapublicacion, editorial, paginas, comentario from libros", conn)
+    consulta = "select id_libros, isbn, titulo, autor, leidom, leidoa, portada, resumen, categoria, fechapublicacion, editorial, paginas, comentario from libros"
+    df = pd.read_sql_query(consulta, conn)
     conn.close()
     return(df)
 

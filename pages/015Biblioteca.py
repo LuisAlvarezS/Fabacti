@@ -1,48 +1,23 @@
 
+import base64
 
 import streamlit as st
 
 from constantes import COPYRIGHT, APP
-from funciones import presentar_encabezado, listalibros, lista_titulos, lista_autores, conectarse_fabacti
+from funciones import lista_libros, presentar_encabezado, lista_libros, lista_titulos, lista_autores, conectarse_fabacti
 
 if 'usuario' in st.session_state:
     presentar_encabezado()
 
-    df = listalibros()
+    df = lista_libros()
     dlibr = df
     totallibros = len(dlibr)
     dlibr = dlibr.sort_values(by = 'titulo', ascending=True)
+    
     st.title(APP + " - Biblioteca")
     st.subheader(f"Total libros: {totallibros}")
 
     totallibros, consultatitulo, consultaautor, lista = st.tabs(['Libros', 'Consulta por titulo', 'Consulta por autor', 'Lista de libros'])
-
-    with totallibros:
-        dft = df.sort_values(by = 'titulo', ascending = True)
-        contadorcol = 0
-        col1, col2, col3, col4 = st.columns(4, vertical_alignment="top")
-        ctp = 0
-        ctl = 0
-        for linea in dft.iterrows():
-            ctl = ctl + 1
-            portada = linea[1]['portada'] 
-            if contadorcol == 4:
-                contadorcol = 0
-            if portada is not None:
-                ctp = ctp + 1
-                contadorcol = contadorcol + 1
-                try:
-                    if contadorcol == 1:
-                        col1.image(portada, caption=linea[1]['titulo'], width=200)
-                    elif contadorcol == 2:
-                        col2.image(portada, caption=linea[1]['titulo'], width=200)
-                    elif contadorcol == 3:
-                        col3.image(portada, caption=linea[1]['titulo'], width=200)
-                    elif contadorcol == 4:
-                        col4.image(portada, caption=linea[1]['titulo'], width=200)
-                except:
-                    continue
-        st.write(f'Total libros con portada: {ctp} de {ctl}')
 
     with consultatitulo:
         libros = lista_titulos()
@@ -109,6 +84,101 @@ if 'usuario' in st.session_state:
     
     with lista:
         st.dataframe(dlibr, column_config = {'id_libros':None,'Leidom':None, 'Leidoa':None,'portada':None})
+
+    with totallibros:
+
+        # 3. CSS para el efecto hover sobre la portada
+        st.markdown("""
+        <style>
+        .book-card {
+            position: relative;
+            width: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+            margin-bottom: 20px;
+        }
+
+        .book-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .book-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.88);
+            color: #ffffff;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+            overflow-y: auto;
+        }
+
+        .book-card:hover .book-overlay {
+            opacity: 1;
+        }
+
+        .book-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .book-overlay h4 {
+            margin: 0 0 8px 0;
+            font-size: 1.05rem;
+            color: #f8fafc;
+        }
+
+        .book-overlay p {
+            margin: 3px 0;
+            font-size: 0.88rem;
+            color: #cbd5e1;
+        }
+        </style>
+        """, unsafe_allow_html=True)
+
+        # 4. Mostrar las portadas en cuadrícula (4 columnas por fila)
+        st.title("Catálogo de Libros")
+        libros = dlibr.to_dict(orient='records')
+
+        columnas_por_fila = 4
+        cols = st.columns(columnas_por_fila)
+
+        for i, libro in enumerate(libros):
+
+            if libro["portada"] is not None:
+                try:
+                    with open(libro["portada"], "rb") as f:
+                        data = base64.b64encode(f.read()).decode()
+                    src = f"data:image/jpeg;base64,{data}"
+                except Exception as e:
+                    #st.write(f"Error al cargar la portada de {libro['titulo']}: {e}")
+                    src = None
+
+            card_html = f"""
+            <div class="book-card">
+                <img src="{src}" alt="{libro['titulo']}">
+                <div class="book-overlay">
+                    <h4>{libro['titulo']}</h4>
+                    <p><strong>Autor:</strong> {libro['autor']}</p>
+                    <p><strong>ISBN:</strong> {libro['isbn']}</p>
+                    <p><strong>Editorial:</strong> {libro['editorial']}</p>
+                    <p><strong>Páginas:</strong> {libro['paginas']}</p>
+                    <p><strong>Categoria:</strong> {libro['categoria']}</p>
+                    <p><strong>Fecha Publicación:</strong> {libro['fechapublicacion']}</p>
+                </div>
+            </div>
+            """
+            with cols[i % columnas_por_fila]:
+                if libro["portada"] is not None:
+                    st.markdown(card_html, unsafe_allow_html=True)
+        
     st.divider()
     st.write(COPYRIGHT)
 
