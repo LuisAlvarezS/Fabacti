@@ -21,7 +21,7 @@ if 'usuario' in st.session_state:
 
             with col_img:
                 if obra[8] and os.path.exists(obra[8]):
-                    st.image(obra[8], use_container_width=True, width = 300)
+                    st.image(obra[8], width='stretch')
                 else:
                     st.info("Imagen no disponible.")
 

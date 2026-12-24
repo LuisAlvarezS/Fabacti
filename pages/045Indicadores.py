@@ -14,11 +14,19 @@ if 'usuario' in st.session_state:
     presentar_encabezado()
     st.title(APP + " - Indicadores")
 
-    proyeccioninflacion, pronosticotipocambio = st.columns(2)
-    tasadesempleo, innovación, publicoverde  = st.columns(3)
+    gen_indicador = st.radio(
+    "Seleccione indicador",
+    ["Posición de Colombia en el Índice Global de Innovación", "Per capita de espacio publico verde Medellin en m2/habitante", "Proyección de la inflación en Colombia"],
+    # captions=[
+    #     "Posición de Colombia en el Índice Global de Innovación",
+    #     "Per capita de espacio publico verde Medellin en m2/habitante",
+    #     "Proyección de la inflación en Colombia",
+    # ],
+)
 
-    with innovación:
-
+#    proyeccioninflacion, pronosticotipocambio = st.columns(2)
+#    tasadesempleo, innovación, publicoverde  = st.columns(3)
+    if gen_indicador == "Posición de Colombia en el Índice Global de Innovación":
         # Indicador de Posición de Colombia en el Índice Global de Innovación
         st.subheader('Posicion de Colombia en el Índice Global de Innovación')
         st.divider()
@@ -46,7 +54,7 @@ if 'usuario' in st.session_state:
         )
         st.plotly_chart(fig1, width='stretch', theme="streamlit", config={"displayModeBar": False})
 
-    with publicoverde:
+    if gen_indicador == "Per capita de espacio publico verde Medellin en m2/habitante":
         # Indicador Per capita de espacio publico verde Medellin en m2/habitante
         st.subheader('Per capita de espacio publico verde Medellin en m2/habitante')
         st.divider()
@@ -73,7 +81,7 @@ if 'usuario' in st.session_state:
         )
         st.plotly_chart(fig2, width='stretch', theme="streamlit", config={"displayModeBar": False})
 
-    with proyeccioninflacion:
+    if gen_indicador == "Proyección de la inflación en Colombia":
 
         # Proyeción de la inflación en Colombia
         st.subheader('Proyección de la inflación en Colombia')
@@ -101,10 +109,9 @@ if 'usuario' in st.session_state:
                     showlegend=False,
         )
         st.plotly_chart(fig1, width='stretch', theme="streamlit", config={"displayModeBar": False})
-        st.divider()
-        st.write(COPYRIGHT)
 
-    with tasadesempleo:
+
+    if gen_indicador == "Tasa de Desempleo Urbano en Colombia":
 
         # Indicador de Tasa de Desempleo Urbano en Colombia
         st.subheader('Tasa de Desempleo Urbano en Colombia')
@@ -133,7 +140,7 @@ if 'usuario' in st.session_state:
         )
         st.plotly_chart(fig1, width='stretch', theme="streamlit", config={"displayModeBar": False})
 
-    with pronosticotipocambio:
+    if gen_indicador == "Pronóstico del Tipo de Cambio en Colombia":
 
         # Indicador de Tasa de Desempleo Urbano en Colombia
         st.subheader('Pronóstico del Tipo de Cambio en Colombia')
