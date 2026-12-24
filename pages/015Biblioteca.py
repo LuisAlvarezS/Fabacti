@@ -83,7 +83,8 @@ if 'usuario' in st.session_state:
             st.write('Libro no encontrado')
     
     with lista:
-        st.dataframe(dlibr, column_config = {'id_libros':None,'Leidom':None, 'Leidoa':None,'portada':None})
+        st.dataframe(dlibr) 
+                     #column_config = {'id_libros':None,'Leidom':None, 'Leidoa':None,'portada':None})
 
     with totallibros:
 
