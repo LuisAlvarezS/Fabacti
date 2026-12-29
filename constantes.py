@@ -2,8 +2,9 @@
 # Archivo de constantes para la aplicación FABACTI
 ENCABEZADO = " :red[Fabacti] :registered: :blue[Consultoría especializada en tecnologías de la información y las comunicaciones]"
 APP = " :red[Fabacti] :registered: "
-COPYRIGHT = ":copyright: 2026 Todos los derechos reservados de autor :red[Fabacti] :registered: Version 2026.001"
-VERSION_FABACTI = "2026.001"
+VERSION_FABACTI = "20261229"
+COPYRIGHT = ":copyright: 2026 Todos los derechos reservados de autor :red[Fabacti] :registered: Version: " + VERSION_FABACTI 
+
 CIUDAD = 'Medellin'
 PAIS = 'Colombia'
 
@@ -36,6 +37,7 @@ BD = 'datos/fabacti.db'
 # Constantes financieras pendientes desarrollar para su automatizacion algun API
 SMMLV2026 = 1750905
 SMMLV2025 = 1423500
+IPC2026 = 6.8
 IPC2025 = 5.1
 IPC2024 = 5.2
 
