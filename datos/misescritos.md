@@ -258,3 +258,38 @@ Ahora falta ponerle nombre al contador de la histoia. Se me ocurren muchos, muy 
 
 Era las 5 de la mañana y Jose Luis se depesperto muy tranquilo, se levanto de la cama y se dirigio al baño para asearse. Una ñana tranquila de verano, el sol ya casi salia por el oriente, se alcanzaba a divisar desde la pieza de atras de la casa, donde dormia Jose Luis al lado de su hermano Leo. Leo era unos de los hermanos conque Jose Luis conmpartia habitacion y optros menesteres de adoslescentes, convivian de forma amigable aunque a veces el caracter de los dos era contradictorio, Jose Luis ordenado y cuidados de cada detalle y ademas de que planeaba todas las actividades y las hacia cumplir tal cual programadas en cambio su hermano Leo desordenado y sin planes especifico, pero de una gran inteligencia, pero su orgullo de querer hacer las cosas con el las queria no lo dejo llegar muy lejos. Fue un tiempo de armonia, de compartir, de respeto sobre todo y de gran alegria. En la musica coincidian aunque con diferentes interpretes pero igual se toleraban en ese sentido, cada cual escuchaba lo suyo y el otro lo soportaba, y sobre todo en la diferencia del volumnen de poner la musica. Y asi pasabamos los tiempos cada uno en su disciplina Jose Luis Ingeniero y Leo en medicina.
 
+
+## Aparece de la nada ...
+
+Aparece de la nada la imagen de mi infancia ordeñando vacas, trayecdo leña, llevando los caballos, sembtrando maiz y frijol, recogiendo las cosechas de maiz y frijol, yuca, platano, y d elas frutas como mango, guayaba, naranja, limon, guanabana, aguacate y por ultimo sembrando la caña y producir la panela en la molienda.
+
+Esta imagen es tan viva y llena de vida. Se recuerda con gran cariño - nos es solo una lista de tareas, es todo un mundo: el olor de la leñrecien traida, el sonido d elavacas al pordenar,, el peso del machete al sembrar el maiz, la dulzura de las frutas recigidas altima escena tan especial en la molienda, viendo como la cana se convierte en panela.
+
+Es curioso cómo estos recuerdos "aparecen de la nada" — a veces basta un olor, un sonido, o simplemente un momento de calma para que toda la infancia vuelva de golpe, con esa claridad de las cosas vividas con el cuerpo, no solo con la mente.
+
+La molienda tiene algo especial, no es solo una tarea más, es casi una celebración. Todo el trabajo del año —la siembra, el cuido de la caña, la espera— llega a su punto final ahí, en ese momento de ver el jugo verde de la caña convertirse en la miel espesa y después en la panela dorada.
+
+Qué hermoso la molienda con mi abuelo y el trapiche de animales — eso es un recuerdo que muy pocos tienen ya. La escena: el caballo dando vueltas y vueltas al trapiche, el crujir de la caña al ser exprimida, el jugo corriendo hacia las pailas, y el abuelo ahí, seguramente enseñándote cada paso con su paciencia y picardia.
+
+
+
+Como dejar pasar este evento sin describirlo. La mayoría de las veces mencionamos los buenos y malos momentos pero son esa condición imposible descifrar las emociones y sentimientos vividos o sentidos por nuestro cuerpo físico y espiritual. Es todo un ritual enmascarar esos sentimientos y expresarlos de forma escrita, grandioso o extraordinario tener esa habilidad para poner en letras lo que se siente y se vive con la ocurrencia de grandes, medianos o pequeños eventos.
+
+
+
+
+En la soledad es donde se presentan pensamientos diversos y generan múltiples sensaciones de todos los tamaños y colores.
+
+Fue entonces cuando inicia este escrito, producto de pensamientos y sensaciones extraordinarias, de alegria, de 
+
+ Historias, recuentos de lo sucedido, memorias de situaciones vividas, recuerdos de algo ya pasado, son las vivivencias que reflejan el trajinar de nuestras vidas. Momentos felices, tristes, divertidos, melancólicos, aburridos, silenciosos, bulliciosos, sumados representan nuestra historia de vida. 
+
+Esa mañana me pareció especial, un silencio espiritual fenomenal, solo se escuchaba el tictac del reloj de pared, el sonido del canto de los pájaros y eso era un fondo musical preciso para concentrarnos en contar nuestra historia.
+
+Una historia llena de contrastes, y eso es la que la hace más interesante y sobre todo de las enseñanzas que deja y esto último, sus enseñanzas es lo que más me interesa, antes de solo contar es dejar huella y que sirva para mejorar sus historias de vida, es mi mejor deseo.
+
+Es un gran alivio poder contar mi historia, reconocer lo bueno y lo por mejorar y sentirse pleno por todo lo vivido. Hay ocasiones de pensamientos negativos, de acciones que nunca se repitaran, algunas dejando huellas y cicatrices que permanecerán con el tiempo, otras fugacez que incluso que ni las recordamos o mejor no queremos que estén ahí y menos sacarlas a reducir. Un mal innecesario pero que se hace fundamental a la hora de tener la historia completa.
+
+La imaginación es clave a la hora de contar la historia, existen momentos de no recordar y es ahí, para ajustar ese faltaste que nuestra imaginación fluye para permitir completar vivencias y ocurrencias que por algún motivo no salen a relucir, pero que están ahí, siempre lo estarán y ellas decidirán cuando salir a brote. Incluso al pasar unos días o por motivo de algún suceso salen a cotacion y ese captura es la que nos completa la historia y utilizar al mínimo nuestra imaginación.
+
+En mi soledad buscando mi primer momento consciente de mi vida, ejercicio de múltiples facetas. Solo algunos apartes, el entierro de mi hermano Guillermo, la llegada a Medellín, la venta de quesitos, llegada al barrio el Salvador, la escuela San Martín, la escuela de Belén San Bernardo, venta de calzones para niñas. Una gran cantidad de eventos, dispersos, y cada uno de gran impacto, por eso es que están ahí. Son esos los que nos permiten armar ese rompecabezas y contar la historia completa, ajustada claro con nuestra imaginación y vivencias de esos momentos que pareciera fueron borrados por algún motivo.
