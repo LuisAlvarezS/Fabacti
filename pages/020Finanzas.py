@@ -6,6 +6,7 @@ import yfinance as yf
 from constantes import COPYRIGHT, APP
 from funciones import presentar_encabezado, conectarse_fabacti
 
+
 if 'usuario' in st.session_state:
     presentar_encabezado()
     st.title(APP + " - Finanzas")
@@ -21,89 +22,38 @@ if 'usuario' in st.session_state:
     datos = yf.Tickers( 'GC=F ICOLCAP.CL EC CIB GOOGL AAPL MSFT AMZN TSLA META C BABA FB T INTC KO XOM DIS TM CSCO ORCL NKE')
     data = yf.download(listasimbolos, start_date2, end_date)
     rendimientos = (data / data.iloc[0] - 1) * 100
-    total = int(len(listaacciones))
-    for i in range(0,total,3):
+
+    gen_bolsa = st.radio(
+    "Seleccione acciones en bolsa",
+    listaacciones,
+    horizontal= True
+)
+    st.divider()
+
+    seleccion1 = gen_bolsa
+    indice1 = listaacciones.index(seleccion1)
+    simbolo1 = listasimbolos[indice1]
+    datos11 = datos.tickers[simbolo1].info
+    empresa = datos11['symbol'] + "--" + datos11['shortName']
+    st.write(f"{empresa}")
+    try:
         try:
-            seleccion1 = listaacciones[i]
-            seleccion2 = listaacciones[i+1]
-            seleccion3 = listaacciones[i+2]
-
-            col1, col2, col3 = st.columns(3)
-
-            try:
-                indice1 = listaacciones.index(seleccion1)
-                simbolo1 = listasimbolos[indice1]
-                datos11 = datos.tickers[simbolo1].info
-                empresa = datos11['symbol'] + "--" + datos11['shortName']
-                col1.write(f"{empresa}")
-                try:
-                    col1.write(f"**Precio:** USD {datos11['currentPrice']:.2f}")
-                except:
-                    col1.write(f"**Precio:** No disponible")
-                try:
-                    col1.write(f"**Volumen:** {datos11['volume']:,}")
-                except:
-                    col1.write(f"**Volumen:** No disponible")
-                try:
-                    col1.write(f"**Capitalización de Mercado:** USD {datos11['marketCap']:,}")
-                except:
-                    col1.write(f"**Capitalización de Mercado:** No disponible")
-                stock1 = yf.Ticker(simbolo1)
-                data1 = stock1.history(start=start_date, end=end_date)
-                col1.line_chart(data1, y='Close', x_label = empresa, y_label= 'Precio USD', width='stretch')
-            except:
-                col1.write('Sin datos')
-
-            try:
-                indice2 = listaacciones.index(seleccion2)
-                simbolo2 = listasimbolos[indice2]
-                datos22 = datos.tickers[simbolo2].info
-                empresa = datos22['symbol'] + "--" + datos22['shortName']
-                col2.write(f"{empresa}")
-                try:
-                    col2.write(f"**Precio:** USD {datos22['currentPrice']:.2f}")
-                except:
-                    col2.write(f"**Precio:** No disponible")
-                try:
-                    col2.write(f"**Volumen:** {datos22['volume']:,}")
-                except:
-                    col2.write(f"**Volumen:** No disponible")
-                try:
-                    col2.write(f"**Capitalización de Mercado:** USD {datos22['marketCap']:,}")
-                except:
-                    col2.write(f"**Capitalización de Mercado:** No disponible")
-                stock2 = yf.Ticker(simbolo2)
-                data2 = stock2.history(start=start_date, end=end_date)
-                col2.line_chart(data2, y='Close', x_label = empresa, y_label= 'Precio USD', width='stretch')
-            except:
-                col2.write('Sin datos')
-
-            try:
-                indice3 = listaacciones.index(seleccion3)
-                simbolo3 = listasimbolos[indice3]
-                datos33 = datos.tickers[simbolo3].info
-                empresa = datos33['symbol'] + "--" + datos33['shortName']
-                col3.write(f"{empresa}")
-                try:
-                    col3.write(f"**Precio:** USD {datos33['currentPrice']:.2f}")
-                except:
-                    col3.write(f"**Precio:** No disponible")
-                try:
-                    col3.write(f"**Volumen:** {datos33['volume']:,}")
-                except:
-                    col3.write(f"**Volumen:** No disponible")
-                try:
-                    col3.write(f"**Capitalización de Mercado:** USD {datos33['marketCap']:,}")
-                except:
-                    col3.write(f"**Capitalización de Mercado:** No disponible")
-                stock3 = yf.Ticker(simbolo3)
-                data3 = stock3.history(start=start_date, end=end_date)
-                col3.line_chart(data3, y='Close', x_label = empresa, y_label= 'Precio USD', width='stretch')
-            except:
-                col3.write('Sin datos')
-
+            st.write(f"**Precio:** USD {datos11['currentPrice']:.2f}")
         except:
-            break
+            st.write(f"**Precio:** No disponible")
+        try:
+            st.write(f"**Volumen:** {datos11['volume']:,}")
+        except:
+            st.write(f"**Volumen:** No disponible")
+        try:
+            st.write(f"**Capitalización de Mercado:** USD {datos11['marketCap']:,}")
+        except:
+            st.write(f"**Capitalización de Mercado:** No disponible")
+        stock1 = yf.Ticker(simbolo1)
+        data1 = stock1.history(start=start_date, end=end_date)
+        st.line_chart(data1, y='Close', x_label = empresa, y_label= 'Precio USD', width='stretch')
+    except:
+        st.write('Sin datos')
     st.divider()  
     st.write(COPYRIGHT)
 else:
