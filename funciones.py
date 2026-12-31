@@ -65,11 +65,27 @@ def frase_aleatoria():
             "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo. - Winston Churchill",
             "La mejor manera de predecir el futuro es crearlo. - Peter Drucker",
             "El éxito no es definitivo, el fracaso no es fatal: lo que cuenta es el coraje para continuar. - Winston Churchill",
-
+            "La única manera de alcanzar lo imposible es creer que es posible. - Lewis Carroll",
+            "La vida es aquello que te sucede mientras estás ocupado haciendo otros planes. - John Lennon",
+            "Aprende a vivir y sabrás morir bien. - Confucio",
+            "El mayor placer en la vida es hacer lo que los demás dicen que no puedes hacer. - Walter Bagehot",
+            "La vida es demasiado corta para ser pequeña. - Oscar Wilde",
+            "El éxito es la suma de pequeños esfuerzos repetidos día tras día. - Robert Collier",
+            "La única manera de alcanzar lo imposible es creer que es posible. - Lewis Carroll",
+            "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo. - Winston Churchill",
+            "La mejor manera de predecir el futuro es crearlo. - Peter Drucker",
+            "El éxito no es definitivo, el fracaso no es fatal: lo que cuenta es el coraje para continuar. - Winston Churchill",
+            "La única manera de alcanzar lo imposible es creer que es posible. - Lewis Carroll",
+            "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo. - Winston Churchill",
+            "La mejor manera de predecir el futuro es crearlo. - Peter Drucker",
+            "El éxito no es definitivo, el fracaso no es fatal: lo que cuenta es el coraje para continuar. - Winston Churchill",
+            "La única manera de alcanzar lo imposible es creer que es posible. - Lewis Carroll",
+            "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo. - Winston Churchill",
+            "La mejor manera de predecir el futuro es crearlo. - Peter Drucker",
         ]
         wfrase = random.choice(frases)
         partes = re.split(r'(?<=\.)\s*-\s*', wfrase)
-        frase = partes[0] + '/Local'
+        frase = partes[0]
         autor = partes[1] if len(partes) > 1 else ''
         return frase, autor
 
@@ -255,3 +271,11 @@ def conectarse_fabacti():
     with st.spinner("Direccionando a la página de inicio ...", show_time=True):  time.sleep(2)
     st.switch_page("Fabacti.py") 
     return()
+
+def save_data(conn, df, table_name):
+    try:
+        # Sobrescribir la tabla con los datos editados
+        df.to_sql(table_name, conn, if_exists="replace", index=False)
+        st.success("Datos guardados correctamente en la base de datos.")
+    except Exception as e:
+        st.error(f"Error al guardar datos: {e}")

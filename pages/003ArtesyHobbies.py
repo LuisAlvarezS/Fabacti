@@ -1,9 +1,10 @@
 import streamlit as st
 import sqlite3
+import pandas as pd
 
 import os
 import constantes as co
-from funciones import presentar_encabezado, conectarse_fabacti
+from funciones import presentar_encabezado, conectarse_fabacti, save_data
 
 if 'usuario' in st.session_state:
     presentar_encabezado()
@@ -39,7 +40,14 @@ if 'usuario' in st.session_state:
                     st.divider()
                     st.write(obra[7])
     with detalle:
-        st.dataframe(artes_hobbies)
+        #st.dataframe(artes_hobbies)
+        query = "SELECT * FROM artes_hobbies ORDER BY titulo"
+        arteshobbies = pd.read_sql_query(query, conn)
+        edited_df = st.data_editor(arteshobbies, num_rows="dynamic")
+
+        # Botón para guardar cambios
+        if st.button("Guardar cambios"):
+            save_data(conn, edited_df, "artes_hobbies")
 
     conn.close()    
 else:

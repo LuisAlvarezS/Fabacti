@@ -17,6 +17,7 @@ if 'usuario' in st.session_state:
     gen_indicador = st.radio(
     "Seleccione indicador",
     ["Posición de Colombia en el Índice Global de Innovación", "Per capita de espacio publico verde Medellin en m2/habitante", "Proyección de la inflación en Colombia"],
+    horizontal=True
     # captions=[
     #     "Posición de Colombia en el Índice Global de Innovación",
     #     "Per capita de espacio publico verde Medellin en m2/habitante",

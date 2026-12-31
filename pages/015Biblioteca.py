@@ -2,9 +2,12 @@
 import base64
 
 import streamlit as st
+import pandas as pd
+import sqlite3 as sql
+import constantes as co
 
 from constantes import COPYRIGHT, APP
-from funciones import lista_libros, presentar_encabezado, lista_libros, lista_titulos, lista_autores, conectarse_fabacti
+from funciones import lista_libros, presentar_encabezado, lista_libros, lista_titulos, lista_autores, conectarse_fabacti, save_data
 
 if 'usuario' in st.session_state:
     presentar_encabezado()
@@ -83,8 +86,17 @@ if 'usuario' in st.session_state:
             st.write('Libro no encontrado')
     
     with lista:
-        st.dataframe(dlibr) 
+
+        #st.dataframe(dlibr) 
+        # Mostrar editor interactivo
+        edited_df = st.data_editor(dlibr, num_rows="dynamic")
                      #column_config = {'id_libros':None,'Leidom':None, 'Leidoa':None,'portada':None})
+        # Botón para guardar cambios
+
+        if st.button("Guardar cambios"):
+            conn = sql.connect(co.BD)
+            save_data(conn, edited_df, "libros")
+            conn.close()
 
     with totallibros:
 

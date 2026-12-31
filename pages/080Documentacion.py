@@ -7,7 +7,7 @@ import os
 from constantes import COPYRIGHT, FUENTESNOTICIAS, APP
 from funciones import presentar_encabezado, conectarse_fabacti
 
-if 'usuario' in st.session_state:
+if 'usuario' in st.session_state and st.session_state['usuario'] == 'albeiro.alvarez.sierra@gmail.com':
     presentar_encabezado()
     documentacion, escritos, archivos = st.tabs(['Documentacion Aplicacion','Mis Escritos','Mis Archivos'])
     with documentacion:
