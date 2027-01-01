@@ -46,7 +46,7 @@ def fabacti():
   with libro:
     st.text('Libro recomendado', help=co.NOTASLIBRO)
     libro = fu.obtener_imagen_aleatoria('img/')
-    st.image(libro, width=100)
+    st.image(libro, width=100, center=True)
   st.divider()
   st.write(co.COPYRIGHT)
 
